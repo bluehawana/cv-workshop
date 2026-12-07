@@ -6,7 +6,7 @@
 
 ---
 
-## 📦 这个 Repo 里有什么
+## 这个 Repo 里有什么
 
 | 文件 | 用途 |
 |---|---|
@@ -15,7 +15,7 @@
 
 ---
 
-## 🚀 快速开始 · Task 0
+## 快速开始 · Task 0
 
 ### 第一步 · 先 Fork 这个模板 Repo
 
@@ -77,7 +77,7 @@ git push
 
 ---
 
-## 🏆 Workshop 挑战 · Task 0 到 Task 4
+## Workshop 挑战 · Task 0 到 Task 4
 
 闯关路径：
 
@@ -114,7 +114,7 @@ https://t.me/+kvfCBofvxek2YTBk
 
 ---
 
-## 📋 所需工具清单
+## 所需工具清单
 
 Workshop 结束后记得注册这些（没有的话）：
 
@@ -126,12 +126,11 @@ Workshop 结束后记得注册这些（没有的话）：
 
 ---
 
-## 🔗 联系方式
+## 联系方式
 
 | 渠道 | 地址 |
 |---|---|
 | LinkedIn | [linkedin.com/in/harvad](https://linkedin.com/in/harvad) |
-| Email | info@hongyanab.com |
 | Subcontract 机会 | [app.verama.com/en/job-requests](https://app.verama.com/en/job-requests) |
 
 ---
